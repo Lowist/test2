@@ -13,7 +13,7 @@ st.title("Tendencia de Ventas Mensuales")
 # Datos base
 # ---------------------------
 meses = ["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"]
-ventas = [20, 27, 25, 32, 38, 41, 47, 53, 58, 62, 65, 70]
+ventas = [20, 27, 25, 32, 38, 41, 47, 53, 58, 62, 65, 80]
 
 df = pd.DataFrame({
     "Mes": meses,
@@ -94,3 +94,4 @@ with tab2:
     st.dataframe(df, use_container_width=True)
 
 st.caption("Mueve el slider para explorar mes a mes o cambia el modo para ver un único mes.")
+
